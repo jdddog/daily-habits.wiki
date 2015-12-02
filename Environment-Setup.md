@@ -44,9 +44,11 @@ Throughout this tutorial we will be using [WebStorm](https://www.jetbrains.com/w
 Once you have downloaded and installed WebStorm, you will need to install the Jetbrains IDE Support plugin for Google Chrome. Install it from [here](https://chrome.google.com/webstore/detail/jetbrains-ide-support/hmhgeddbohgjknpmjagkdomcpobmllji?hl=en).
 
 #### Open and configure project in WebStorm.
-To open the project in WebStorm, click File -> Open and open the root folder of your project, in this case uoa-diary-api-examples.
+To open the project in WebStorm, click File -> Open and open the root folder of your project, in this case daily-habits.
 
-We now need to download the projects dependencies using the package manager npm. To do so, open a terminal in the root of the project directory; this can be done in WebStorm by hovering over the button in the bottom corner and clicking terminal.
+We now need to download the projects dependencies using the package manager npm. To do so, open a terminal in the root of the project directory; this can be done in WebStorm by hovering over the button in the bottom corner of the screen and clicking terminal. The terminal window will now pop up.
+
+![Webstorm terminal](https://raw.githubusercontent.com/jdddog/daily-habits/tutorial/tutorial/webstorm-terminal.png)
 
 The dependencies for the project are specified in the file bower.json and the developlemt specific dependencies are specified in package.json. To install the JavaScript dependencies run the following command:
 
