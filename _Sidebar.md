@@ -1,4 +1,4 @@
-1. [Home](https://github.com/jdddog/daily-habits/wiki/Daily-Habits-Tutorial-App)
+1. [Home](Daily-Habits-Tutorial-App)
 1. [Environment Setup]()
 1. [Getting your API Token] ()
 1. [Creating a calendar]()
