@@ -4,4 +4,13 @@ A great way to get started with the uoa-diary-api is to complete this tutorial, 
 
 When you have finished the tutorial you will be able to:
 
-* 
+* Setup your web development environment.
+* Use WebStorm to run and debug web applications.
+* Use basic git commands.
+* Use npm and bower to download JavaScript dependencies.
+* Get your dairy-api token.
+* Create calendars with the uoa-diary-api.
+* Create events in a calendar.
+* Find events.
+* Update events.
+* Delete events.
