@@ -68,4 +68,6 @@ If the following error pops up:
 
 ![Port error](https://raw.githubusercontent.com/jdddog/daily-habits/tutorial/tutorial/port-error.png)
 
-Then open Google Chrome, right click the JetBrains IDE Support plugin icon, click options and make sure the port is set to the same value as in the error message.
+Then open Google Chrome, right click the JetBrains IDE Support plugin icon, click options and make sure the port is set to the same value as in the error message. Click apply.
+
+![Port error](https://raw.githubusercontent.com/jdddog/daily-habits/tutorial/tutorial/port-settings.png)
