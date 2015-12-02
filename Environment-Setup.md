@@ -53,7 +53,7 @@ We now need to download the projects dependencies using the package manager npm.
 The dependencies for the project are specified in the file bower.json and the developlemt specific dependencies are specified in package.json. To install the JavaScript dependencies run the following command:
 
 ```bash
-npm install
+C:\Users\user\Documents\GitHub\daily-habits>npm install
 ```
 
 To test that everything is working, right click index.html and click Run index.html. This should open a webpage in Google Chrome displaying the following:
