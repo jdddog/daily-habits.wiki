@@ -27,7 +27,7 @@ git.exe is located on the following path: C:\Users\{user name}\AppData\Local\Git
 You should now be able to run the git shell from the command line:
 
 ```bash
-C:\Users\user>git
+C:\Users\user\Documents\GitHub>git
 usage: git [--version] [--help] [-C <path>] [-c name=value]
 ...
 ```
@@ -36,7 +36,7 @@ usage: git [--version] [--help] [-C <path>] [-c name=value]
 Clone the daily-habits repository that is stored on GitHub using GitHub for Windows, or the terminal:
 
 ```bash
-git clone https://github.com/UoA-CompSci/daily-habits.git
+C:\Users\user\Documents\GitHub>git clone https://github.com/UoA-CompSci/daily-habits.git
 ```
 #### Install WebStorm
 Throughout this tutorial we will be using [WebStorm](https://www.jetbrains.com/webstorm/), a JavaScript IDE because it enables you to run and debug web applications easily. It is free for students; to get your student licence visit this page https://www.jetbrains.com/student/. To download WebStorm visit this page https://www.jetbrains.com/webstorm/.
