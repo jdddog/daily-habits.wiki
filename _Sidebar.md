@@ -1,4 +1,4 @@
-1. [Home](Daily-Habits-Tutorial-App)
+1. [Home](Home)
 1. [Environment Setup](Environment Setup)
 1. [Getting your API Token] (Getting your API Token)
 1. [Creating a Calendar](Creating a Calendar)
