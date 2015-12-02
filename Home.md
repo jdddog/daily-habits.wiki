@@ -15,6 +15,6 @@ When you have finished the tutorial you will be able to:
 * Update events.
 * Delete events.
 
-The daily habits application is written with the [AngularJS](https://angularjs.org/) JavaScript framework and [Angular Material](https://material.angularjs.org/latest/) user interface components. Some details about these frameworks will be provided in the tutorial, however more details can be found by following those links.
+The daily habits application is written with the [AngularJS](https://angularjs.org/) JavaScript framework and [Angular Material](https://material.angularjs.org/latest/) user interface components. Some details about these frameworks will be provided in the tutorial, however more details can be found on their respective home pages.
 
 To begin the tutorial start with setting up your [web development environment](Environment-Setup).
