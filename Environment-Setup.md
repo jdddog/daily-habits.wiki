@@ -50,7 +50,7 @@ We now need to download the projects dependencies using the package manager npm.
 
 ![Webstorm terminal](https://raw.githubusercontent.com/jdddog/daily-habits/tutorial/tutorial/webstorm-terminal.png)
 
-The dependencies for the project are specified in the file bower.json and the developlemt specific dependencies are specified in package.json. To install the JavaScript dependencies run the following command:
+The dependencies for the project are specified in the file bower.json and the development specific dependencies are specified in package.json. To install the JavaScript dependencies run the following command:
 
 ```bash
 C:\Users\user\Documents\GitHub\daily-habits>npm install
