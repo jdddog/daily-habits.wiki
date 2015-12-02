@@ -33,10 +33,10 @@ usage: git [--version] [--help] [-C <path>] [-c name=value]
 ```
 
 #### Clone project
-Clone the uoa-diary-api-examples repository that is stored on GitHub using GitHub for Windows, or the terminal:
+Clone the daily-habits repository that is stored on GitHub using GitHub for Windows, or the terminal:
 
 ```bash
-git clone https://github.com/UoA-CompSci/uoa-diary-api-examples.git
+git clone https://github.com/UoA-CompSci/daily-habits.git
 ```
 #### Install WebStorm
 Throughout this tutorial we will be using [WebStorm](https://www.jetbrains.com/webstorm/), a JavaScript IDE because it enables you to run and debug web applications easily. It is free for students; to get your student licence visit this page https://www.jetbrains.com/student/. To download WebStorm visit this page https://www.jetbrains.com/webstorm/.
