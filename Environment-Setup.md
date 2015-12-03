@@ -15,7 +15,7 @@ Usage: npm <command>
 ...
 ```
 #### Install GitHub Desktop
-You can download GitHub Desktop from https://desktop.github.com/. If you are using Windows, once installed you will need to add git.exe to your path. If using a Mac skip to testing if the git shell works below.
+git is used by the JavaScript package manager to automatically grab code from GitHub, we will also be using git to clone the tutorial repository. You can download GitHub Desktop from https://desktop.github.com/. If you are using Windows, once installed you will need to add git.exe to your path. If using a Mac skip to testing if the git shell works below.
 
 git.exe is located on the following path: C:\Users\{user name}\AppData\Local\GitHub\PortableGit_{random chars}\bin This path differs based on your user name and the name of the PortableGit folder.
 
@@ -33,7 +33,7 @@ usage: git [--version] [--help] [-C <path>] [-c name=value]
 ```
 
 #### Clone project
-Clone the daily-habits repository that is stored on GitHub using GitHub for Windows, or the terminal:
+Now that git is installed clone the daily-habits repository using GitHub for Windows, or the terminal:
 
 ```bash
 C:\Users\user\Documents\GitHub>git clone https://github.com/UoA-CompSci/daily-habits.git
@@ -56,7 +56,7 @@ The dependencies for the project are specified in the file bower.json and the de
 C:\Users\user\Documents\GitHub\daily-habits>npm install
 ```
 
-To test that everything is working, right click index.html and click Run index.html. 
+To test that everything is working, right click `index.html` and click `Run index.html`. 
 
 ![Debug](https://raw.githubusercontent.com/jdddog/daily-habits/tutorial/tutorial/webstorm-debug.png)
 
