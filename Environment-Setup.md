@@ -71,3 +71,5 @@ If the following error pops up:
 Open Google Chrome, right click the JetBrains IDE Support plugin icon, click options and make sure the port is set to the same value as in the error message. Click apply.
 
 ![Port error](https://raw.githubusercontent.com/jdddog/daily-habits/tutorial/tutorial/port-settings.png)
+
+Now that our development environment is setup you can move onto [getting your diary-api token](Getting your API Token).
