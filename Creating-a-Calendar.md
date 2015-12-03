@@ -73,7 +73,7 @@ This line specifies the controller for the Angular applications, which is define
 <script src="../../uoacalendar-js/dist/uoacalendar.js"></script>
 <script src="js/controllers.js"></script>
 ```
-The first script imports the AngularJs library, which registers a callback that will be executed by the browser when the  HTML page is fully downloaded. When the callback is executed, Angular looks for the `ngApp` directive.
+The first script imports the AngularJs library, which registers a callback that will be executed by the browser when the  HTML page is fully downloaded. When the callback is executed, Angular looks for the `ngApp` directive and then starts the controller specified by `ng-controller`.
 
 The second script imports the diary-api JavaScript library.
 
