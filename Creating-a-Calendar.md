@@ -61,13 +61,19 @@ Running app/index.html should give you the following output (with a different ca
 ```
 The `ng-app` attribute represents an Angular directive named `ngApp` (Angular uses spinal-case for its custom attributes and `camelCase` for the corresponding directives which implement them). This directive is used to flag the html element that Angular should consider to be the root element of our application. This gives application developers the freedom to tell Angular if the entire html page or only a portion of it should be treated as the Angular application. We name our ngApp dailyHabits in this example.
 
+**ng-controller**
+```HTML
+<body ng-controller="dailyHabitsCtrl">
+```
+This line specifies the controller for the Angular applications, which is defined in the file `controller.js`.
+
 **script tags**
 ```HTML
 <script src="bower_components/angular/angular.min.js"></script>
 <script src="../../uoacalendar-js/dist/uoacalendar.js"></script>
 <script src="js/controllers.js"></script>
 ```
-The first script imports the AngularJs library, which registers a callback that will be executed by the browser when the  HTML page is fully downloaded. When the callback is executed, Angular looks for the `ngApp` directive. If Angular finds the directive, it will bootstrap the application with the root of the application DOM being the element on which the ngApp directive was defined.
+The first script imports the AngularJs library, which registers a callback that will be executed by the browser when the  HTML page is fully downloaded. When the callback is executed, Angular looks for the `ngApp` directive.
 
 The second script imports the diary-api JavaScript library.
 
@@ -78,7 +84,7 @@ The third script imports `controller.js` which contains our code for adding the 
 ```HTML
 Created calendar with id: {{calendarId}}
 ```
-This line shows you how to use an Angular binding, the double curly brackets, which in this case inserts the variable `calendarId` into the page. The `calendarId` variable is defined in `controler.js` which explained next.
+This line shows you how to use an Angular binding, the double curly brackets, which in this case inserts the variable `calendarId` into the page. The `calendarId` variable is defined in `controller.js` which explained next.
 
 #### What is the JavaScript code doing?
 
