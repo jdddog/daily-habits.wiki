@@ -1,1 +1,1 @@
-Documentation licensed under [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) and based loosely on the [Angular PhoneCat Tutorial](https://docs.angularjs.org/tutorial).
+Documentation licensed under [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/), based on the great [Angular PhoneCat Tutorial](https://docs.angularjs.org/tutorial).
