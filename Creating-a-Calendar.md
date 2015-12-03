@@ -32,7 +32,7 @@ This daily habits application is driven by two key files, the HTML file app/inde
 var apiToken = "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJvcmlnX2lhdCI6MTQyMjQ5ODk0OSwiZXhwIjoxNDIyNDk5MjQ5LCJ1c2VyX2lkIjoyLCJ1c2VybmFtZSI6ImRldmVsb3BlciIsImVtYWlsIjoidGVzdEBhdWNrbGFuZC5hYy5ueiJ9.7jLkEBovT2HvT2noL4xdIhddaY8wpZpEVYEDHnnNm1Y"
 var dailyHabits = angular.module('dailyHabits');
 
-dailyHabits.controller('dailyHabitsCtrl', function ($scope, $mdSidenav, $mdUtil, $mdDialog, localStorageService, $q) {
+dailyHabits.controller('dailyHabitsCtrl', function ($scope) {
     $scope.client = new UoACalendarClient(apiToken);
     $scope.calendarId = null;
 
