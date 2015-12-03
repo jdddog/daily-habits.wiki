@@ -13,7 +13,16 @@ This resets your workspace to step 0 of the tutorial app. Remember you can open 
 You must repeat this for every future step in the tutorial and change the number to the number of the step you are on. This will cause any changes you made within your working directory to be lost.
 
 #### Adding a calendar
+This daily habits application is driven by two key files, the HTML file index.html and the JavaScript controller.js
 
+
+```html
+
+```
+
+```js
+
+```
 
 #### Experiments
 
