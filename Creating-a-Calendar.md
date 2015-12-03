@@ -28,9 +28,9 @@ This daily habits application is driven by two key files, the HTML file app/inde
     <script src="js/controllers.js"></script>
 
 </head>
-    <body ng-controller="dailyHabitsCtrl">
-        Created calendar with id: {{calendarId}}
-    </body>
+<body ng-controller="dailyHabitsCtrl">
+Created calendar with id: {{calendarId}}
+</body>
 </html>
 ```
 
