@@ -54,7 +54,14 @@ dailyHabits.controller('dailyHabitsCtrl', function ($scope) {
 
 Running app/index.html should give you the following output (with a different calendar id).
 
-#### What is the code doing?
+#### What is the HTML code doing?
+**`ng-app` directive**
+
+**script tags**
+
+**Double-curly binding**
+
+#### What is the JavaScript code doing?
 
 #### Experiments
 
