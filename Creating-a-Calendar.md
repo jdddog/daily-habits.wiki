@@ -8,6 +8,6 @@ In the `daily-habits` directory, run this command:
 git checkout -f step-0
 ```
 
-This resets your workspace to step 0 of the tutorial app. Remember you can open a terminal in [WebStorm](Environment Setup#open-and-configure-project-in-webstorm)
+This resets your workspace to step 0 of the tutorial app. Remember you can open a terminal in [WebStorm](Environment Setup#open-and-configure-project-in-webstorm).
 
 You must repeat this for every future step in the tutorial and change the number to the number of the step you are on. This will cause any changes you made within your working directory to be lost.
