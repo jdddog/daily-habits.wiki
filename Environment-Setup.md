@@ -17,7 +17,7 @@ Usage: npm <command>
 #### Install GitHub Desktop
 git is used by the JavaScript package manager to automatically grab code from GitHub, we will also be using git to clone the tutorial repository. You can download GitHub Desktop from https://desktop.github.com/. If you are using Windows, once installed you will need to add git.exe to your path. If using a Mac skip to testing if the git shell works below.
 
-git.exe is located on the following path: C:\Users\{user name}\AppData\Local\GitHub\PortableGit_{random chars}\bin This path differs based on your user name and the name of the PortableGit folder.
+git.exe is located on the following path: C:\Users\{user name}\AppData\Local\GitHub\PortableGit_{random chars}\cmd This path differs based on your user name and the name of the PortableGit folder.
 
 1. Search for environment variables using the system search
 2. Click _Edit the system environment variables_
