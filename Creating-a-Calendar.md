@@ -17,33 +17,39 @@ This daily habits application is driven by two key files, the HTML file app/inde
 
 ```html
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" ng-app="dailyHabits">
 <head>
     <meta charset="UTF-8">
-    <title></title>
+    <title>Daily Habits</title>
+
+    <link rel="stylesheet" href="css/app.css">
+    <script src="bower_components/angular/angular.min.js"></script>
+    <script src="../../uoacalendar-js/dist/uoacalendar.js"></script>
+    <script src="js/controllers.js"></script>
+
 </head>
-<body ng-controller="dailyHabitsCtrl">
-    Created Calendar: {{calendarId}}
-</body>
+    <body ng-controller="dailyHabitsCtrl">
+        Created calendar with id: {{calendarId}}
+    </body>
 </html>
 ```
 
 ```js
 var apiToken = "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJvcmlnX2lhdCI6MTQyMjQ5ODk0OSwiZXhwIjoxNDIyNDk5MjQ5LCJ1c2VyX2lkIjoyLCJ1c2VybmFtZSI6ImRldmVsb3BlciIsImVtYWlsIjoidGVzdEBhdWNrbGFuZC5hYy5ueiJ9.7jLkEBovT2HvT2noL4xdIhddaY8wpZpEVYEDHnnNm1Y"
-var dailyHabits = angular.module('dailyHabits');
+var dailyHabits = angular.module('dailyHabits', []);
 
 dailyHabits.controller('dailyHabitsCtrl', function ($scope) {
     $scope.client = new UoACalendarClient(apiToken);
-    $scope.calendarId = null;
 
-    client.addCalendar("Daily Habits").then(function (args)
+    $scope.client.addCalendar("Daily Habits").then(function (args)
     {
         $scope.calendarId = args.data.id;
+        $scope.$apply();
     }).catch(function (args){
-       console.log(JSON.stringify(args.res));
-       console.log(args.data);
+        console.log(JSON.stringify(args.res));
+        console.log(JSON.stringify(args.data));
     });
-};
+});
 ```
 
 #### Experiments
