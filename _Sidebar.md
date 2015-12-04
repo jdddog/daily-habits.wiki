@@ -3,7 +3,7 @@
 1. [Getting your API Token] (Getting your API Token)
 1. [Creating a Calendar](Creating a Calendar)
 1. [Creating Events](Creating Events)
-1. [Custom fields](Event Custom Fields)
+1. [Event Custom Fields](Event Custom Fields)
 1. [Listing Events](Listing Events)
 1. [Updating Events](Updating Events)
 1. [Finding Events](Finding Events)
