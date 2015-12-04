@@ -6,6 +6,6 @@
 1. [Event Custom Fields](Event Custom Fields)
 1. [Listing Events](Listing Events)
 1. [Updating an Event](Updating Events)
-1. [Creating multiple Events](Updating Events)
+1. [Creating Multiple Events](Updating Events)
 1. [Finding Events](Finding Events)
 1. [Deleting Events](Deleting Events)
