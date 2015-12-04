@@ -11,6 +11,7 @@ When you have finished the tutorial you will be able to:
 * Get your dairy-api token.
 * Create calendars with the uoa-diary-api.
 * Create events in a calendar.
+* Create custom fields for calendars and events.
 * Find events.
 * Update events.
 * Delete events.
