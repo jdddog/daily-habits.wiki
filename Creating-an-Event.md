@@ -8,7 +8,7 @@ git checkout -f step-2
 
 #### List of events
 
-`**app/index.html**`
+**`app/index.html`**
 ```html
 <!DOCTYPE html>
 <html lang="en" ng-app="dailyHabits">
@@ -46,7 +46,7 @@ The code has changed in two places. First, because we are using the Angular Mate
 
 Second, we have added code within the `initialiseCalendar` function. When we are notified that a new calendar has been created (inside the function passed to `addCalendar(...).then`), the `addEvent` function is called to add an event to this calendar. When we are notified that the event has been created (inside the function passed to `addEvent(...).then`) we push the results to `$scope.events` and call `$scope.$apply()` to make the bindings update. Because `md-list-item` repeats over each event in the array $scope.events, the new event is displayed in a list on the webpage.
 
-`**js\main-controller.js**`
+**`js\main-controller.js`**
 ```js
 var dailyHabits = angular.module('dailyHabits', ['ngMaterial']);
 
