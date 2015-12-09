@@ -1,3 +1,10 @@
+In this step we will enable users to edit a habit after it has been created. To begin, in the `daily-habits` directory, run the command:
+
+```bash
+git checkout -f 8
+```
+
+#### The dialog
 
 ```html
 <md-icon class="md-secondary" ng-click="openEditHabitDialog($event, event)" aria-label="Chat" md-svg-icon="img/icons/ic_edit_48px.svg" ng-disabled="!isDayEditable()"></md-icon>
