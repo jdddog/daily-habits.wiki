@@ -74,3 +74,6 @@ dailyHabits.controller('mainCtrl', function ($scope) {
      $scope.initialiseCalendar();
 });
 ```
+
+#### Summary
+The [next step](Creating Multiple Events) explains how to create multiple events.
