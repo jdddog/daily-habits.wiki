@@ -44,7 +44,7 @@ git checkout -f step-2
 #### Add an event
 The code has changed in two places. First, because we are using the Angular Material library, we have added it to the list of dependencies in the first line.
 
-Second, we have added code within the `initialiseCalendar` function. When we are notified that a new calendar has been created (inside the function passed to `addCalendar(...).then`), the `addEvent` function is called to add an event to this calendar. When we are notified that the event has been created (inside the function passed to `addEvent(...).then`) we push the results to `$scope.events` and call `$scope.$apply()` to make the bindings update. Because `md-list-item` repeats over each event in the array $scope.events, the new event is displayed in a list on the webpage.
+Second, we have added code within the `initialiseCalendar` function. When we are notified that a new calendar has been created (inside the function passed to `addCalendar(...).then`), the `addEvent` function is called to add an event to this calendar. When we are notified that the event has been created (inside the function passed to `addEvent(...).then`) we push the results to `$scope.events` and call `$scope.$apply()` to update the bindings. The new event is displayed in a list on the webpage because `md-list-item` repeats over each event in the array $scope.events creating a checkbox, inserting the event name into a paragraph html element and an edit button for each event.
 
 **`js\main-controller.js`**
 ```js
