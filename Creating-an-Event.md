@@ -8,7 +8,7 @@ git checkout -f step-2
 
 #### Adding an event
 
-```js
+```html
 <!DOCTYPE html>
 <html lang="en" ng-app="dailyHabits">
 <head>
