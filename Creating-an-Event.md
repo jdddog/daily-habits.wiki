@@ -6,7 +6,9 @@ In the daily-habits directory, run this command:
 git checkout -f step-2
 ```
 
-#### List of events
+#### User interface
+
+The daily habits app is built using the [Angular Material](https://material.angularjs.org/latest/) user interface component library. For this step of the tutorial we have added a [list](https://material.angularjs.org/latest/demo/list) which is populated with the events created by the diary-api in `app/main-controller.js`. Each list item (`md-list-item`) contains a checkbox (`<md-checkbox></md-checkbox>`), event title (`<p> {{ event.title }} </p>`) and a button which will be used to edit a habit later on (`<md-icon ...></md-icon>`). The items in the list are populated with the `ng-repeat="event in events"` tag, which creates an `md-list-item` for every event in the `$scope.events` array from the `app/main-controller.js` controller.
 
 **`app/index.html`**
 ```html
@@ -44,7 +46,7 @@ git checkout -f step-2
 #### Add an event
 The code has changed in two places. First, because we are using the Angular Material library, we have added it to the list of dependencies in the first line.
 
-Second, we have added code within the `initialiseCalendar` function. When we are notified that a new calendar has been created (inside the function passed to `addCalendar(...).then`), the `addEvent` function is called to add an event to this calendar. When we are notified that the event has been created (inside the function passed to `addEvent(...).then`) we push the results to `$scope.events` and call `$scope.$apply()` to update the bindings. The new event is displayed in a list on the webpage because `md-list-item` repeats over each event in the array $scope.events creating a checkbox, inserting the event name into a paragraph html element and an edit button for each event.
+Second, we have added code within the `initialiseCalendar` function. When we are notified that a new calendar has been created (inside the function passed to `addCalendar(...).then`), the `addEvent` function is called to add an event to this calendar. When we are notified that the event has been created (inside the function passed to `addEvent(...).then`) we push the results to `$scope.events` and call `$scope.$apply()` to update the bindings, which results in the list of events being refreshed on the page.
 
 **`js\main-controller.js`**
 ```js
