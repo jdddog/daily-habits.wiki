@@ -6,8 +6,9 @@ In the daily-habits directory, run this command:
 git checkout -f step-2
 ```
 
-#### Adding an event
+#### List of events
 
+`app/index.html`
 ```html
 <!DOCTYPE html>
 <html lang="en" ng-app="dailyHabits">
@@ -40,6 +41,10 @@ git checkout -f step-2
 </html>
 ```
 
+#### Add an event
+The calendar API client is called
+
+`js\main-controller.js`
 ```js
 var dailyHabits = angular.module('dailyHabits', ['ngMaterial']);
 
