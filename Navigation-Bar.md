@@ -1,3 +1,10 @@
+In this step we will create the navigation bar, using the `findEvents` diary-api method and `moments` an easy to use JavaScript date library. To begin, in the `daily-habits` directory, run the command:
+
+```bash
+git checkout -f 6
+```
+
+#### The navigation bar
 
 ```html
     <md-toolbar class="md-tall" layout="column">
