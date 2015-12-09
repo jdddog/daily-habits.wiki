@@ -1,4 +1,4 @@
-In this step you will add multiple events to a calendar. In the `daily-habits` directory, run the command:
+In this step you will list the events in a calendar and use the same calendar after a page refresh. In the `daily-habits` directory, run the command:
 
 ```bash
 git checkout -f 4
