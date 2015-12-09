@@ -5,9 +5,9 @@ git checkout -f 3
 ```
 
 #### Adding multiple events.
-To add multiple events to a calendar, we use the `addEvents` method. The only difference with `addEvent` is that you supply it with an array of events (`events` parameter) and it returns an array of events when they have successfully been added (`data` parameter).
+To add multiple events to a calendar, we use the `addEvents` method. To use this method supply it with a calendar id and an array of the events (`events` parameter) to add to the calendar. The `then` method returns an array of the added events  (`data` parameter).
 
-The code that changed in the JavaScript controller are listed below:
+The code that changed in the JavaScript controller is listed below:
 
 **`app/js/main-controller.js`**
 ```js
