@@ -1,3 +1,21 @@
+In this step you will add multiple events to a calendar. In the `daily-habits` directory, run the command:
+
+```bash
+git checkout -f 4
+```
+
+#### Listing events.
+
+```js
+$scope.displayEvents = function() {
+   $scope.client.listEvents($scope.calendarId).then(function(data){
+      $scope.events = data;
+         $scope.$apply();
+   });
+};
+```
+
+#### Using the same calendar
 
 ```js
 var dailyHabits = angular.module('dailyHabits', ['ngMaterial', 'LocalStorageModule']);
