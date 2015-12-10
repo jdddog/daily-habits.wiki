@@ -91,3 +91,4 @@ This line shows you how to use an Angular binding, the double curly brackets, wh
 #### Experiments
 
 #### Summary
+The [next step](Creating an Event) explains how to create an event with the diary-api and display it in a list with the AngularJS and Angular Material.

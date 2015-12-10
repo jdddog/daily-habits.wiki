@@ -1,4 +1,4 @@
-In this step we will create a popup dialog with a graph visualising the success rate of each habit. To begin, in the `daily-habits` directory, run the command:
+In this step we will create a popup dialog with a graph visualising the success rate of habits. To begin, in the `daily-habits` directory, run the command:
 
 ```bash
 git checkout -f 9

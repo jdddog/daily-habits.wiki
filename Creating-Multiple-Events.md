@@ -24,4 +24,4 @@ $scope.client.addEvents($scope.calendarId, events).then(function (data) {
 ```
 
 #### Summary
-The [next step](Listing Events) explains how to list events with the diary-api and how to keep using the same calendar (rather than creating a new one on every page refresh).
+The [next step](Listing Events) explains how to list events with the diary-api and how to use the same calendar after a page reload.

@@ -9,3 +9,6 @@ Your current API token is displayed in the popup window. If you would like to ge
 ![diaryapi home](https://raw.githubusercontent.com/jdddog/daily-habits/tutorial/tutorial/diary-token.png)
 
 Copy this token and keep it for the next step in the tutorial, [creating your first calendar](Creating a Calendar).
+
+#### Summary
+The [next step](Adding a Calendar) explains how to update an event when the user changes a checkbox.

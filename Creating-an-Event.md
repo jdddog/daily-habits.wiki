@@ -62,16 +62,22 @@ dailyHabits.controller('mainCtrl', function ($scope) {
             $scope.calendarId = data.id;
 
             $scope.client.addEvent($scope.calendarId, {title:"Run", start: new Date()}).then(function(data){
-                $scope.events.push(data);
-                $scope.$apply();
+                $scope.displayEvents([data]);
             });
 
         }).catch(function (error) {
             console.log(JSON.stringify(error));
         });
     };
+    
+    $scope.displayEvents = function(events) {
+        $scope.client.listEvents($scope.calendarId).then(function(data){
+            $scope.events = data;
+            $scope.$apply();
+        });
+    };
 
-     $scope.initialiseCalendar();
+    $scope.initialiseCalendar();
 });
 ```
 

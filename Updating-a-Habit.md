@@ -79,3 +79,6 @@ git checkout -f 8
         });
     };
 ```
+
+#### Summary
+The [last step](Creating a Graph) explains how to create a graph to visualise the success rate of different habits.

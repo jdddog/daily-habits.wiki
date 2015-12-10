@@ -5,6 +5,9 @@ git checkout -f 7
 ```
 
 #### The dialog
+The following code creates a dialog with a form containing details of a habit, including a name, description and end date
+(or number of days). When the Done button is clicked, the `saveHabit` function is called. The dialog code is stored in a 
+separate html file.
 
 **`app/habit.tmpl.html`**
 ```html
@@ -56,8 +59,10 @@ git checkout -f 7
 </md-dialog>
 ```
 
-#### The controller
+The following code opens and closes the habit dialog described above. Note that a different controller is used to control
+this dialog.
 
+**`app\js\main-controller.js`**
 
 ```js
     $scope.openNewHabitDialog = function (event) {
@@ -75,6 +80,14 @@ git checkout -f 7
         $mdDialog.hide('');
     };
 ```
+
+#### Saving the habit
+A habit is a collection of events, so to save the habit, we need to create an event for each day, give them a common
+id so that we can associate them with a habit and save them to the database.
+
+We use a second controller to control the saving and updating of habits: 
+
+**`app\js\habit-controller.js`**
 
 ```js
 
@@ -129,3 +142,6 @@ angular.module('dailyHabits').controller('habitCtrl', function ($scope, localSto
 });
 
 ```
+
+#### Summary
+The [next step](Updating a Habit) explains how to update a habit, in particular, how to delete multiple events and then create multiple events again.
