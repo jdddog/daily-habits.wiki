@@ -1,4 +1,8 @@
-Before diving into the uoa-diary-api you should setup your environment as explained in this section of the tutorial.
+Before diving into the diary-api you should setup your environment as explained in this section of the tutorial.
+
+#### Using the terminal
+
+You will need to use the terminal in this tutorial. To open a terminal in Windows, right click on the task bar and click Open Command Prompt. Alternatively, if you wish to open a terminal at a particular folder, hold shift whilst right clicking the folder and then click Open Command Prompt here.
 
 #### Install Node.js
 Node.js is a JavaScript runtime that ships with the package manager npm, which we will be using to install JavaScript dependencies. You can install Node.js from https://nodejs.org/download/. Once Node.js is installed you should be able to access node and npm from the terminal:
