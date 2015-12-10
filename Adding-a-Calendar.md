@@ -5,7 +5,7 @@ Before starting, make sure you have set up your development environment and inst
 In the `daily-habits` directory, run this command:
 
 ```bash
-git checkout -f step-0
+git checkout -f 1
 ```
 
 This resets your workspace to step 0 of the tutorial app. Remember you can open a terminal in [WebStorm](Environment Setup#open-and-configure-project-in-webstorm).
