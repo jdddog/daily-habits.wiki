@@ -1,8 +1,14 @@
+In this step we will create a popup dialog with a graph visualising the success rate of each habit. To begin, in the `daily-habits` directory, run the command:
 
+```bash
+git checkout -f 9
+```
+
+#### The dialog
 ```html
-            <md-button class="md-icon-button" aria-label="Statistics" ng-click="openStatsDialog($event)">
-                <md-icon md-svg-icon="img/icons/ic_insert_chart_black_48px.svg"></md-icon>
-            </md-button>
+<md-button class="md-icon-button" aria-label="Statistics" ng-click="openStatsDialog($event)">
+    <md-icon md-svg-icon="img/icons/ic_insert_chart_black_48px.svg"></md-icon>
+</md-button>
 ```
 
 **`stats.tmpl.html`**
