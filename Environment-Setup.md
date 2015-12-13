@@ -42,6 +42,25 @@ Now that git is installed clone the daily-habits repository using GitHub for Win
 ```bash
 C:\Users\user\Documents\GitHub>git clone https://github.com/UoA-CompSci/daily-habits.git
 ```
+
+Navigate to the daily-habits folder.
+
+```bash
+C:\Users\user\Documents\GitHub>cd daily-habits
+```
+
+Fetch all branches.
+
+```bash
+C:\Users\user\Documents\GitHub>git fetch --all
+```
+
+Checkout step 0.
+
+```bash
+C:\Users\user\Documents\GitHub>git checkout -f 0
+```
+
 #### Install WebStorm
 Throughout this tutorial we will be using [WebStorm](https://www.jetbrains.com/webstorm/), a JavaScript IDE because it enables you to run and debug web applications easily. It is free for students; to get your student licence visit this page https://www.jetbrains.com/student/. To download WebStorm visit this page https://www.jetbrains.com/webstorm/.
 
