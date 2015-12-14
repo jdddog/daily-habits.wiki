@@ -63,21 +63,7 @@ Then, to add these events to the calendar, we use the `addEvents` method. To use
 and the array of events. When the resolved callback is called, we assign the new list of events to `$scope.events` and 
 refresh the bindings.
 
-The code that changed in the JavaScript controller is listed below:
-
-**`app/js/main-controller.js`**
-```js
-var events = [
-    {title: "Run", start: new Date()},
-    {title: "Run", start: new Date()},
-    {title: "Run", start: new Date()}
-];
-
-$scope.client.addEvents($scope.calendarId, events).then(function (data) {
-    $scope.events = data;
-    $scope.$apply();
-});
-```
+The web page should now list three events called 'Run', each with a corresponding checkbox and edit button.
 
 #### Summary
 The [next step](Listing Events) explains how to list events with the diary-api and how to use the same calendar after a page reload.
