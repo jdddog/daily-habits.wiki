@@ -79,7 +79,7 @@ The dependencies for the project are specified in the file bower.json and the de
 C:\Users\user\Documents\GitHub\daily-habits>npm install
 ```
 
-To test that everything is working, right click `index.html` and click `Run index.html`. 
+To test that everything is working, right click `app/index.html` and click `Run index.html`. 
 
 ![Debug](https://raw.githubusercontent.com/jdddog/daily-habits/tutorial/tutorial/webstorm-debug.png)
 
