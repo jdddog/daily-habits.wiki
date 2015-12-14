@@ -174,7 +174,14 @@ This is used in the controller to manipulate dates.
 This snippet of the html code defines the navigation bar user interface. It consists of a toolbar with a button to
 show the previous days events, a heading to display the current day and a button to navigate to the next days events.
 
+```html
+<md-checkbox ng-model="event.todo" ng-change="onEventChanged(event)" ng-disabled="!isDayEditable()"></md-checkbox>
 ```
+
+The checkbox has been changed, now it has a statement specified for `ng-disabled`, which, if it evaluates to True, the
+checkbox is disabled, else it is enabled. This is used to stop people editing events in the future and past.
+
+```js
 $scope.displayEvents = function() {
     $scope.currentDateStr = $scope.displayedDay.format('ddd Do MMM YYYY');
     var begin = $scope.displayedDay.clone().startOf('day');
