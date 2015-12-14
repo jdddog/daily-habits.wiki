@@ -12,7 +12,7 @@ This resets your workspace to step 0 of the tutorial app. Remember you can open 
 
 You must repeat this for every future step in the tutorial and change the number to the number of the step you are on. This will cause any changes you made within your working directory to be lost.
 
-#### Adding a calendar
+#### The code
 This daily habits application is driven by two key files, the HTML file app/index.html and the JavaScript file app/js/main-controller.js, displayed below.
 
 **`app/index.html`**
@@ -145,6 +145,12 @@ so that the new calendar id is displayed on the web page.
 
 The function passed to `catch` is called when the Promise is rejected, in this example, this is if the calendar failed
 to be added.
+
+```js
+$scope.initialiseCalendar();
+```
+
+Last, we call the initialiseCalendar function.
 
 #### Summary
 The [next step](Creating an Event) explains how to create an event with the diary-api and display it in a list with the AngularJS and Angular Material.
