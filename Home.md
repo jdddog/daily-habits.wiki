@@ -1,6 +1,16 @@
-A great way to get started with the uoa-diary-api is to complete this tutorial, which walks you through creating an example application. The application you will build allows a person to define and keep track of activities that they want to become habits. The habits for the current day can be checked off when they are done, graphs can also be visualized summarizing your progress on making an activity a habit.
+A great way to get started with the uoa-diary-api is to complete this tutorial, which walks you through creating an example 
+application. The application you will build allows a person to define and keep track of activities that they want to become 
+habits. The habits for the current day can be checked off when they are done, graphs can also be visualized summarizing 
+your progress on making an activity a habit.
 
 ![Daily habits app](https://raw.githubusercontent.com/jdddog/daily-habits/tutorial/tutorial/daily-habits.png)
+
+TODO: describe the app in more detail
+
+The goal of the daily habits app is to only show the events they have for a particular day and the navigation bar being
+used to change what day of events is currently displayed. In `app\js\main-controller.js` we have changed the dates of the
+three 'Run' events to be yesterday, today and tomorrow using the [moment.js](http://momentjs.com/) library. You can find
+more details about using moments at momentjs.com, however, 
 
 When you have finished the tutorial you will be able to:
 

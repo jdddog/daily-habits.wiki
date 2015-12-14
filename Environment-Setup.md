@@ -83,7 +83,7 @@ To test that everything is working, right click `app/index.html` and click `Run 
 
 ![Debug](https://raw.githubusercontent.com/jdddog/daily-habits/tutorial/tutorial/webstorm-debug.png)
 
-This should open a webpage in Google Chrome displaying the following:
+This should open a web page in Google Chrome displaying the following:
 
 ![Index](https://raw.githubusercontent.com/jdddog/daily-habits/tutorial/tutorial/webstorm-index-html.png)
 
