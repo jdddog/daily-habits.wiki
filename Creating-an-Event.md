@@ -25,7 +25,7 @@ events in a list and using the diary-api to add an event to our calendar. These 
     <script src="bower_components/angular-animate/angular-animate.min.js"></script>
     <script src="bower_components/angular-aria/angular-aria.min.js"></script>
     <script src="bower_components/angular-material/angular-material.min.js"></script>
-    <script src="bower_components/uoacalendar-js/dist/uoacalendar.js"></script>
+    <script src="bower_components/diary-api/dist/diary-api.js"></script>
     <script src="js/main-controller.js"></script>
 </head>
 <body ng-controller="mainCtrl">
@@ -49,7 +49,7 @@ events in a list and using the diary-api to add an event to our calendar. These 
 var dailyHabits = angular.module('dailyHabits', ['ngMaterial']);
 
 dailyHabits.controller('mainCtrl', function ($scope) {
-    $scope.client = new UoACalendarClient("eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJvcmlnX2lhdCI6MTQyMjQ5ODk0OSwiZXhwIjoxNDIyNDk5MjQ5LCJ1c2VyX2lkIjoyLCJ1c2VybmFtZSI6ImRldmVsb3BlciIsImVtYWlsIjoidGVzdEBhdWNrbGFuZC5hYy5ueiJ9.7jLkEBovT2HvT2noL4xdIhddaY8wpZpEVYEDHnnNm1Y");
+    $scope.client = new DiaryClient("eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJvcmlnX2lhdCI6MTQyMjQ5ODk0OSwiZXhwIjoxNDIyNDk5MjQ5LCJ1c2VyX2lkIjoyLCJ1c2VybmFtZSI6ImRldmVsb3BlciIsImVtYWlsIjoidGVzdEBhdWNrbGFuZC5hYy5ueiJ9.7jLkEBovT2HvT2noL4xdIhddaY8wpZpEVYEDHnnNm1Y");
     $scope.events = [];
     $scope.calendarId = null;
 
@@ -80,7 +80,7 @@ dailyHabits.controller('mainCtrl', function ($scope) {
 <script src="bower_components/angular-animate/angular-animate.min.js"></script>
 <script src="bower_components/angular-aria/angular-aria.min.js"></script>
 <script src="bower_components/angular-material/angular-material.min.js"></script>
-<script src="bower_components/uoacalendar-js/dist/uoacalendar.js"></script>
+<script src="bower_components/diary-api/dist/diary-api.js"></script>
 <script src="js/main-controller.js"></script>
 ```
 

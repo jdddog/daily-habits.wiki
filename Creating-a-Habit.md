@@ -25,7 +25,7 @@ which contains a separate controller (habitCtrl) for managing habits.
     <script src="bower_components/node-uuid/uuid.js"></script>
     <script src="bower_components/angular-local-storage/dist/angular-local-storage.js"></script>
     <script src="bower_components/moment/moment.js"></script>
-    <script src="bower_components/uoacalendar-js/dist/uoacalendar.js"></script>
+    <script src="bower_components/diary-api/dist/diary-api.js"></script>
     <script src="js/main-controller.js"></script>
     <script src="js/habit-controller.js"></script>
 </head>

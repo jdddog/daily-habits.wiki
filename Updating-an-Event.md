@@ -21,7 +21,7 @@ git checkout -f 5
     <script src="bower_components/angular-aria/angular-aria.min.js"></script>
     <script src="bower_components/angular-material/angular-material.min.js"></script>
     <script src="bower_components/angular-local-storage/dist/angular-local-storage.js"></script>
-    <script src="bower_components/uoacalendar-js/dist/uoacalendar.js"></script>
+    <script src="bower_components/diary-api/dist/diary-api.js"></script>
     <script src="js/main-controller.js"></script>
 </head>
 <body ng-controller="mainCtrl">
@@ -45,7 +45,7 @@ git checkout -f 5
 var dailyHabits = angular.module('dailyHabits', ['ngMaterial', 'LocalStorageModule']);
 
 dailyHabits.controller('mainCtrl', function ($scope, localStorageService) {
-    $scope.client = new UoACalendarClient("eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJvcmlnX2lhdCI6MTQyMjQ5ODk0OSwiZXhwIjoxNDIyNDk5MjQ5LCJ1c2VyX2lkIjoyLCJ1c2VybmFtZSI6ImRldmVsb3BlciIsImVtYWlsIjoidGVzdEBhdWNrbGFuZC5hYy5ueiJ9.7jLkEBovT2HvT2noL4xdIhddaY8wpZpEVYEDHnnNm1Y");
+    $scope.client = new DiaryClient("eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJvcmlnX2lhdCI6MTQyMjQ5ODk0OSwiZXhwIjoxNDIyNDk5MjQ5LCJ1c2VyX2lkIjoyLCJ1c2VybmFtZSI6ImRldmVsb3BlciIsImVtYWlsIjoidGVzdEBhdWNrbGFuZC5hYy5ueiJ9.7jLkEBovT2HvT2noL4xdIhddaY8wpZpEVYEDHnnNm1Y");
     $scope.calendarId = null;
     $scope.events = [];
 

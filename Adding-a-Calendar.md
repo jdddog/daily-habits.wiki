@@ -25,7 +25,7 @@ This daily habits application is driven by two key files, the HTML file app/inde
 
     <link rel="stylesheet" href="css/app.css">
     <script src="bower_components/angular/angular.min.js"></script>
-    <script src="bower_components/uoacalendar-js/dist/uoacalendar.js"></script>
+    <script src="bower_components/diary-api/dist/diary-api.js"></script>
     <script src="js/main-controller.js"></script>
 
 </head>
@@ -40,7 +40,7 @@ Created calendar with id: {{calendarId}}
 var dailyHabits = angular.module('dailyHabits', []);
 
 dailyHabits.controller('mainCtrl', function ($scope) {
-    $scope.client = new UoACalendarClient("eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJvcmlnX2lhdCI6MTQyMjQ5ODk0OSwiZXhwIjoxNDIyNDk5MjQ5LCJ1c2VyX2lkIjoyLCJ1c2VybmFtZSI6ImRldmVsb3BlciIsImVtYWlsIjoidGVzdEBhdWNrbGFuZC5hYy5ueiJ9.7jLkEBovT2HvT2noL4xdIhddaY8wpZpEVYEDHnnNm1Y");
+    $scope.client = new DiaryClient("eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJvcmlnX2lhdCI6MTQyMjQ5ODk0OSwiZXhwIjoxNDIyNDk5MjQ5LCJ1c2VyX2lkIjoyLCJ1c2VybmFtZSI6ImRldmVsb3BlciIsImVtYWlsIjoidGVzdEBhdWNrbGFuZC5hYy5ueiJ9.7jLkEBovT2HvT2noL4xdIhddaY8wpZpEVYEDHnnNm1Y");
     $scope.calendarId = null;
 
     $scope.initialiseCalendar = function () {
@@ -66,7 +66,7 @@ The `ng-app` attribute represents an Angular directive named `ngApp` (Angular us
 ```html
 <link rel="stylesheet" href="css/app.css">
 <script src="bower_components/angular/angular.min.js"></script>
-<script src="bower_components/uoacalendar-js/dist/uoacalendar.js"></script>
+<script src="bower_components/diary-api/dist/diary-api.js"></script>
 <script src="js/main-controller.js"></script>
 ```
 
@@ -108,12 +108,12 @@ We connected the dots between the presentation, data, and logic components as fo
 * Properties appended to `$scope` in the controller can be referenced within the `<body ng-controller="mainCtrl">` tag.
 
 ```
-$scope.client = new UoACalendarClient("eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJvcmlnX2lhdCI6MTQyMjQ5ODk0OSwiZXhwIjoxNDIyNDk5MjQ5LCJ1c2VyX2lkIjoyLCJ1c2VybmFtZSI6ImRldmVsb3BlciIsImVtYWlsIjoidGVzdEBhdWNrbGFuZC5hYy5ueiJ9.7jLkEBovT2HvT2noL4xdIhddaY8wpZpEVYEDHnnNm1Y");
+$scope.client = new DiaryClient("eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJvcmlnX2lhdCI6MTQyMjQ5ODk0OSwiZXhwIjoxNDIyNDk5MjQ5LCJ1c2VyX2lkIjoyLCJ1c2VybmFtZSI6ImRldmVsb3BlciIsImVtYWlsIjoidGVzdEBhdWNrbGFuZC5hYy5ueiJ9.7jLkEBovT2HvT2noL4xdIhddaY8wpZpEVYEDHnnNm1Y");
 $scope.calendarId = null;
 ```
 
-Next, we define a `UoACalendarClient` which contains the methods used to talk to the diary-api server, the full list of
-method calls can be seen [here](). An API token is already specified for `UoACalendarClient` in this example, you can 
+Next, we define a `DiaryClient` which contains the methods used to talk to the diary-api server, the full list of
+method calls can be seen [here](). An API token is already specified for `DiaryClient` in this example, you can
 replace it with the token you retrieved in part 3 of the tutorial.
 
 ```js
@@ -128,7 +128,7 @@ $scope.initialiseCalendar = function () {
 ```
 
 This snippet defines a function called `initialiseCalendar`, inside we create a new calendar by calling the `addCalendar`
-function of the `UoACalendarClient`. This function returns a [Promise](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Promise), which is a convenient way to handle asynchronous 
+function of the `DiaryClient`. This function returns a [Promise](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Promise), which is a convenient way to handle asynchronous
 method calls in JavaScript. A promise can be in one of three states:
 
 * pending: waiting for results.
