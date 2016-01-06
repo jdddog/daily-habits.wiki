@@ -40,7 +40,7 @@ usage: git [--version] [--help] [-C <path>] [-c name=value]
 Now that git is installed clone the daily-habits repository using GitHub for Windows, or the terminal:
 
 ```bash
-C:\Users\user\Documents\GitHub>git clone https://github.com/UoA-CompSci/daily-habits.git
+C:\Users\user\Documents\GitHub>git clone https://github.com/jdddog/daily-habits.git
 ```
 
 Navigate to the daily-habits folder.
