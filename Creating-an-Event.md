@@ -3,7 +3,7 @@ In this part of the tutorial you will create an event with the diary-api and sho
 In the daily-habits directory, run this command:
 
 ```bash
-git checkout -f step-2
+git checkout -f 2
 ```
 
 #### The code
