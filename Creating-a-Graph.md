@@ -63,6 +63,10 @@ Changes to **`app/index.html`**
 
 Changes to **`app/js/main-controller.js`**
 ```js
+var dailyHabits = angular.module('dailyHabits', ['ngMaterial', 'LocalStorageModule', 'nvd3']);
+```
+
+```js
 $scope.openStatsDialog = function (event) {
     $mdDialog.show({
         scope: $scope.$new(),
@@ -115,6 +119,7 @@ angular.module('dailyHabits').controller('statsCtrl', function ($scope, localSto
     $scope.graphOptions = {
         chart: {
             type: 'pieChart',
+            width: 500,
             height: 500,
             x: function (d) {
                 return d.key;
@@ -221,6 +226,12 @@ In the toolbar in `app/index.html` we have added a button to open the new statis
 it calls `openStatsDialog` in the main controller (below).
 
 ```js
+var dailyHabits = angular.module('dailyHabits', ['ngMaterial', 'LocalStorageModule', 'nvd3']);
+```
+
+In the above line, from `app/js/main-controller.js` we have imported the nvd3 library into angular to enable us to display graphs.
+
+```js
 $scope.openStatsDialog = function (event) {
     $mdDialog.show({
         scope: $scope.$new(),
@@ -274,6 +285,7 @@ angular.module('dailyHabits').controller('statsCtrl', function ($scope, localSto
     $scope.graphOptions = {
         chart: {
             type: 'pieChart',
+            width: 500,
             height: 500,
             x: function (d) {
                 return d.key;
